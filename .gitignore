@@ -1,0 +1,19 @@
+# Ignora i file e le cartelle generati da IDE
+**/.project
+**/.classpath
+**/.settings
+/.metadata/
+
+# Ignora i file e le cartelle generati da build e compilazione
+**/target
+**/node_modules
+**/.angular
+**/dist
+**/.vscode
+**/coverage
+
+# Ignora file specifici
+*.ear
+proxy.conf.json
+/.tern-project
+CartaAcqOrdWEB/.factorypath
